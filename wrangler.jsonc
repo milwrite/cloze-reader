@@ -60,7 +60,7 @@
     "APP_ID": "cloze",
     "RELEASE": "dev",
     "LEGACY_ORIGIN": "https://reader.inference-arcade.com",
-    "CLOZE_MODEL": "@cf/deepseek-ai/deepseek-v4.1-flash-1017"
+    "CLOZE_MODEL": "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
   },
   "observability": {
     "enabled": true
